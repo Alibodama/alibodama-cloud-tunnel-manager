@@ -6,7 +6,7 @@
 
 [🇮🇷 فارسی](README.md)　|　[🇬🇧 English](README.en.md)
 
-<badge color="warning">در حال آماده‌سازی</badge>
+**وضعیت: در حال آماده‌سازی**
 
 </div>
 
